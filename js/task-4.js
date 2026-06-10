@@ -7,11 +7,11 @@ form.addEventListener("submit", actionsOnSubmit);
 function actionsOnSubmit(event) {
   event.preventDefault();
 
-  const email = emailSelector.value;
-  const password = passwordSelector.value;
+  const email = emailSelector.value.trim();
+  const password = passwordSelector.value.trim();
 
   if (email === "" || password === "") {
-    return console.log("All form fields must be filled in");
+    return alert("All form fields must be filled in");
   }
 
   const dataObj = { email, password };

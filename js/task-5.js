@@ -5,8 +5,11 @@ function getRandomHexColor() {
 }
 
 const btn = document.querySelector(".change-color");
-const form = document.querySelector(".widget");
+const colorName = document.querySelector("span.color");
+const form = document.body;
 
 btn.addEventListener("click", () => {
-  form.style.backgroundColor = getRandomHexColor();
+  const color = getRandomHexColor();
+  colorName.textContent = color;
+  form.style.backgroundColor = color;
 });
